@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>测试PDF</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            color: #666;
+            line-height: 1.5;
+        }
+        ul {
+            color: #666;
+        }
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 72px;
+            color: rgba(0, 0, 0, 0.1);
+            z-index: -1;
+            white-space: nowrap;
+            rotate: -45deg;
+        }
+    </style>
+</head>
+<body>
+    <div class="watermark">Sample</div>
+    <h1>测试PDF文档</h1>
+    <p>这是一个用于测试PDF转PPTX功能的示例文档。</p>
+    <h2>主要功能</h2>
+    <ul>
+        <li>PDF文件上传</li>
+        <li>水印检测和去除</li>
+        <li>文本提取</li>
+        <li>图像提取</li>
+        <li>生成PPTX</li>
+    </ul>
+    <h2>技术栈</h2>
+    <p>前端：React + TypeScript + Arco Design</p>
+    <p>后端：Node.js + Express</p>
+    <p>PDF处理：pdf-lib</p>
+    <p>PPTX生成：pptxgenjs</p>
+</body>
+</html>
